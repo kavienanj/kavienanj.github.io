@@ -6,6 +6,10 @@ export type NewsItem = {
 // Curated by hand — update here when something new happens.
 export const news: NewsItem[] = [
   {
+    date: "Dec 2026",
+    text: "Paper on random sampling for learned index fitting accepted at the ERU Research Symposium 2026.",
+  },
+  {
     date: "Oct 2026",
     text: "Paper on tool-feedback corruption in mathematical reasoning agents accepted at the NeurIPS 2026 Math-AI Workshop.",
   },
