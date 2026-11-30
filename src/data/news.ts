@@ -10,6 +10,10 @@ export const news: NewsItem[] = [
     text: "Paper on random sampling for learned index fitting accepted at the ERU Research Symposium 2026.",
   },
   {
+    date: "Nov 2026",
+    text: "Launched the Supply-Chain Threat Atlas, an interactive threat-intelligence map of open-source software supply-chain incidents.",
+  },
+  {
     date: "Oct 2026",
     text: "Paper on tool-feedback corruption in mathematical reasoning agents accepted at the NeurIPS 2026 Math-AI Workshop.",
   },

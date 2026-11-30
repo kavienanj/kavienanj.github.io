@@ -6,10 +6,21 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, description, tech, github, year, category } = project.data;
+const { title, description, tech, github, demo, featured, year, category } = project.data;
 ---
 
-<article class="border border-border rounded-lg p-5 bg-surface flex flex-col h-full">
+<article
+  class={`border rounded-lg p-5 bg-surface flex flex-col h-full ${
+    featured ? "border-accent ring-1 ring-accent/30" : "border-border"
+  }`}
+>
+  {
+    featured && (
+      <span class="self-start mb-2 text-xs px-2 py-0.5 rounded-full font-medium bg-accent text-white">
+        Featured
+      </span>
+    )
+  }
   <div class="flex items-start justify-between gap-3">
     <h3 class="font-serif text-lg font-semibold">{title}</h3>
     {
@@ -23,6 +34,13 @@ const { title, description, tech, github, year, category } = project.data;
     }
   </div>
   <p class="text-sm text-text-muted mt-2 leading-relaxed flex-1">{description}</p>
+  {
+    demo && (
+      <p class="text-sm mt-3">
+        <a href={demo} target="_blank" rel="noopener noreferrer">View live site ↗</a>
+      </p>
+    )
+  }
   <div class="flex flex-wrap gap-2 mt-4">
     {
       tech.map((t) => (

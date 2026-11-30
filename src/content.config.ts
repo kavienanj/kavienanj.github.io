@@ -28,6 +28,8 @@ const projects = defineCollection({
     description: z.string(),
     tech: z.array(z.string()),
     github: z.string().url().optional(),
+    demo: z.string().url().optional(),
+    featured: z.boolean().default(false),
     year: z.string().optional(),
     category: z.string().optional(),
     order: z.number().default(0),
