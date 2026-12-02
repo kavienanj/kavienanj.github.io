@@ -10,6 +10,7 @@ const publications = defineCollection({
     year: z.number(),
     status: z.enum(['submitted', 'in-prep', 'published']),
     role: z.string().optional(),
+    award: z.string().optional(),
     links: z
       .object({
         pdf: z.string().url().optional(),

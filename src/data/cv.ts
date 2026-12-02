@@ -74,6 +74,7 @@ export const skills = [
 ];
 
 export const awards = [
+  { title: "Best Paper Award — ERU Research Symposium 2026", note: "Random Sampling for Linear Learned Index Fitting", period: "Dec 2026" },
   { title: "Best AI Solution Award — DreamShot AI Hackathon", note: "SafeCom", period: "Jan 2025" },
   { title: "Winner — Idealize 4.0 (Open Category, AIESEC)", note: "Localize Sri Lanka", period: "Aug 2024" },
   { title: "Winner — Devthon 1.0", note: "Localize Sri Lanka", period: "Mar 2024" },

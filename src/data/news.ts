@@ -7,6 +7,10 @@ export type NewsItem = {
 export const news: NewsItem[] = [
   {
     date: "Dec 2026",
+    text: "Paper on random sampling for learned index fitting received the Best Paper Award at the ERU Research Symposium 2026.",
+  },
+  {
+    date: "Dec 2026",
     text: "Paper on random sampling for learned index fitting accepted at the ERU Research Symposium 2026.",
   },
   {

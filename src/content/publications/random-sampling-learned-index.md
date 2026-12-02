@@ -5,6 +5,7 @@ venue: "ERU Research Symposium 2026, University of Moratuwa"
 year: 2026
 status: "published"
 role: "First Author"
+award: "Best Paper Award"
 order: 3
 ---
 
