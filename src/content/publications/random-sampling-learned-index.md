@@ -1,7 +1,7 @@
 ---
 title: "Random Sampling for Linear Learned Index Fitting"
 authors: "Kavienan Jegatheesan (First Author)"
-venue: "ERU Research Symposium 2026, University of Moratuwa"
+venue: "ERU Research Symposium 2026, University of Moratuwa (Oral & Poster)"
 year: 2026
 status: "published"
 role: "First Author"

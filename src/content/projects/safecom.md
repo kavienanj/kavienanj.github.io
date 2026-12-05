@@ -3,7 +3,7 @@ title: "SafeCom"
 description: "AI-powered spam and scam detection app that analyzes call duration, call history, contact details, and message content to identify suspicious activity."
 tech: ["Flutter", "Kotlin", "OpenAI APIs", "Next.js", "Node.js"]
 github: "https://github.com/kavienanj/safecom"
-year: "2026"
+year: "2025"
 category: "Group Project"
 order: 3
 ---

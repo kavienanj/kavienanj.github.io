@@ -26,20 +26,20 @@ export const experience = [
     org: "University of Moratuwa",
     url: "https://uom.lk",
     type: "Part-time, On-site",
-    period: "Aug 2026 – Present",
+    period: "Aug 2026 – Dec 2026",
     bullets: [
       "Conduct lab sessions for CS2033 (Data Communication and Networking), teaching undergraduates core networking concepts including IP addressing, TCP/IP, and the OSI layer stack, with hands-on practicals using real Cisco switches and routers.",
     ],
   },
   {
     role: "Cybersecurity Engineer Intern",
-    org: "WSO2 Lanka Pvt Limited",
-    url: "https://wso2.com",
+    org: "ChoreoLabs (formerly WSO2 Lanka Pvt Limited)",
+    url: "https://choreolabs.com/",
     type: "Full-time, On-site",
     period: "Nov 2025 – May 2026",
     bullets: [
       "Developed a scheduled scanning system that evaluates GitHub repositories against security, maintenance, and community standards, with a monitoring dashboard.",
-      "Built an AI-powered service to refine security advisory content to public announcement standards, along with a companion Chrome extension.",
+      "Built an AI-powered service to refine security advisory content to public announcement standards, along with a companion Chrome Extension to consume it.",
     ],
   },
   {
@@ -49,8 +49,8 @@ export const experience = [
     type: "Part-time, Remote",
     period: "June 2024 – May 2025",
     bullets: [
-      "Led a team of developers building an end-to-end eSIM sales platform: website backend and mobile apps.",
-      "Oversaw deployment, maintenance, payment gateway integrations, and testing.",
+      "Led a team of developers in building end-to-end eSIM sales platform website backends and mobile apps.",
+      "Oversaw deployment, maintenance, payment gateway integrations, and testing to ensure reliability and scalability.",
     ],
   },
   {
@@ -61,20 +61,24 @@ export const experience = [
     period: "Mar 2024 – July 2025",
     bullets: [
       "Developed \"Operate\", a mobile app for task management, issue tracking, and employee training.",
-      "Led UI/UX design and implementation for users in Middle Eastern organizations.",
+      "Led UI/UX design and implementation to ensure a user-friendly experience tailored for users in Middle Eastern organizations.",
     ],
   },
 ];
 
 export const skills = [
-  { label: "Programming Languages", items: ["Python", "TypeScript", "SQL", "Java", "C", "C++", "Solidity", "Bash"] },
-  { label: "AI & LLMs", items: ["OpenAI API", "Anthropic API", "LangChain / LangGraph", "Prompt Engineering", "MCP"] },
-  { label: "Cybersecurity Tools", items: ["OWASP ZAP", "Wireshark", "Nmap", "Burp Suite"] },
-  { label: "Frameworks & Cloud", items: ["React.js", "Next.js", "Node.js", "Docker", "AWS", "Google Cloud"] },
+  { label: "Security", items: ["OWASP Top 10", "Burp Suite", "OWASP ZAP", "Nmap", "Nessus", "Metasploit", "Wireshark", "Hashcat"] },
+  { label: "AI & Agentic Systems", items: ["LLMs", "LangChain / LangGraph", "MCP", "Hugging Face", "OpenAI & Anthropic APIs"] },
+  { label: "Programming Languages", items: ["Python", "TypeScript", "JavaScript", "SQL", "Java", "C", "C++", "Rust", "Dart", "Solidity", "Bash"] },
+  { label: "Parallel & High-Performance Computing", items: ["CUDA", "OpenMP", "MPI", "POSIX Threads", "Linux", "QEMU"] },
+  { label: "Frameworks & Libraries", items: ["Next.js", "React.js", "Node.js", "Express.js", "Flask", "FastAPI", "Flutter", "Web3.js", "Tailwind CSS"] },
+  { label: "Database Systems", items: ["MySQL", "PostgreSQL", "Firebase Firestore", "DynamoDB", "MongoDB", "SQLite", "Redis"] },
+  { label: "Cloud & DevOps", items: ["AWS (EC2, S3, Lambda, DynamoDB)", "Google Cloud", "Docker", "Kubernetes", "GitHub Actions"] },
 ];
 
 export const awards = [
   { title: "Best Paper Award — ERU Research Symposium 2026", note: "Random Sampling for Linear Learned Index Fitting", period: "Dec 2026" },
+  { title: "1st Runner Up — ZER0-DAY CTF 2026 (Inter-University, ISACA Student Group of SLTC)", note: "Team r00tk1t", period: "Feb 2026" },
   { title: "Best AI Solution Award — DreamShot AI Hackathon", note: "SafeCom", period: "Jan 2025" },
   { title: "Winner — Idealize 4.0 (Open Category, AIESEC)", note: "Localize Sri Lanka", period: "Aug 2024" },
   { title: "Winner — Devthon 1.0", note: "Localize Sri Lanka", period: "Mar 2024" },

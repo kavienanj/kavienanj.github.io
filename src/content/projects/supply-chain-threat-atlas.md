@@ -1,7 +1,7 @@
 ---
-title: "Supply-Chain Threat Atlas"
+title: "OSS Supply-Chain Threat Atlas"
 description: "An interactive threat-intelligence atlas of open-source software supply-chain incidents, covering malicious packages, hijacked CI/CD pipelines, compromised maintainer accounts, and rogue IDE and browser extensions, with every record linked to its public write-ups."
-tech: ["TypeScript", "React", "D3.js", "Vite", "Tailwind CSS", "Threat Intelligence"]
+tech: ["React.js", "TypeScript", "Vite", "Tailwind CSS", "D3.js", "Recharts"]
 github: "https://github.com/kavienanj/supply-chain-threat-atlas"
 demo: "https://kavienanj.github.io/supply-chain-threat-atlas/"
 featured: true

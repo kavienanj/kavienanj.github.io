@@ -15,7 +15,7 @@ export const news: NewsItem[] = [
   },
   {
     date: "Nov 2026",
-    text: "Launched the Supply-Chain Threat Atlas, an interactive threat-intelligence map of open-source software supply-chain incidents.",
+    text: "Launched the OSS Supply-Chain Threat Atlas, an interactive threat-intelligence map of open-source software supply-chain incidents.",
   },
   {
     date: "Oct 2026",

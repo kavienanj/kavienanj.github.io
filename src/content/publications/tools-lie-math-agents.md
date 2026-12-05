@@ -1,7 +1,7 @@
 ---
 title: "When Tools Lie: Reliability of Mathematical Agents Under Corrupted Tool Feedback"
 authors: "Kavienan Jegatheesan (First Author)"
-venue: "6th Workshop on Mathematical Reasoning and AI, NeurIPS 2026"
+venue: "6th Workshop on Mathematical Reasoning and AI, NeurIPS 2026 (Poster)"
 year: 2026
 status: "published"
 role: "First Author"
