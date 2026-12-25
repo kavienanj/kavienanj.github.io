@@ -28,7 +28,7 @@ export const experience = [
     type: "Part-time, On-site",
     period: "Aug 2026 – Dec 2026",
     bullets: [
-      "Conduct lab sessions for CS2033 (Data Communication and Networking), teaching undergraduates core networking concepts including IP addressing, TCP/IP, and the OSI layer stack, with hands-on practicals using real Cisco switches and routers.",
+      "Teach undergraduates core networking concepts, including IP addressing, TCP/IP, and the OSI layer stack, and conduct hands-on lab practicals using real Cisco switches and routers.",
     ],
   },
   {
@@ -38,8 +38,8 @@ export const experience = [
     type: "Full-time, On-site",
     period: "Nov 2025 – May 2026",
     bullets: [
-      "Developed a scheduled scanning system that evaluates GitHub repositories against security, maintenance, and community standards, with a monitoring dashboard.",
-      "Built an AI-powered service to refine security advisory content to public announcement standards, along with a companion Chrome Extension to consume it.",
+      "Developed a scheduled scanning system that evaluates 1,000+ GitHub repositories weekly against security, maintenance, and community standards to surface risks, with a monitoring dashboard.",
+      "Built an AI-powered service, used daily, that refines security advisory content to public announcement standards, with a Chrome Extension. It saves security engineers and product teams at least a day of refinement delay.",
     ],
   },
   {
@@ -49,8 +49,8 @@ export const experience = [
     type: "Part-time, Remote",
     period: "June 2024 – May 2025",
     bullets: [
-      "Led a team of developers in building end-to-end eSIM sales platform website backends and mobile apps.",
-      "Oversaw deployment, maintenance, payment gateway integrations, and testing to ensure reliability and scalability.",
+      "Led a team of developers in building the official eSIM sales and distribution web and mobile applications. Oversaw deployment, maintenance, payment gateway integrations, and testing to ensure reliability and scalability.",
+      "Developed admin dashboards featuring real-time analytics, transaction monitoring, and troubleshooting tools.",
     ],
   },
   {
@@ -60,8 +60,8 @@ export const experience = [
     type: "Part-time, Remote",
     period: "Mar 2024 – July 2025",
     bullets: [
-      "Developed \"Operate\", a mobile app for task management, issue tracking, and employee training.",
-      "Led UI/UX design and implementation to ensure a user-friendly experience tailored for users in Middle Eastern organizations.",
+      "Developed \"Operate\", a mobile app for task management, issue tracking, and employee training. Led UI/UX design and implementation to ensure a user-friendly experience tailored for users in Middle Eastern organizations.",
+      "Managed end-to-end deployment and release processes for both Google Play and Apple App Store.",
     ],
   },
 ];
