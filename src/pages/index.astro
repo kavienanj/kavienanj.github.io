@@ -134,9 +134,6 @@ const projects = (await getCollection("projects"))
               <span class="text-sm text-text-muted">{item.period}</span>
             </div>
             <p class="text-sm text-text-muted italic">{item.degree}</p>
-            <ul class="text-sm mt-1 list-disc list-inside text-text-muted">
-              {item.details.map((d) => <li>{d}</li>)}
-            </ul>
           </div>
         ))
       }

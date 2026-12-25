@@ -6,17 +6,12 @@ export const education = [
     location: "Moratuwa, Sri Lanka",
     degree: "B.Sc. (Honours) in Engineering — Computer Science & Engineering (Cybersecurity Stream)",
     period: "Mar 2023 – Present",
-    details: ["GPA: 3.68 / 4.0"],
   },
   {
     school: "Royal College",
     location: "Colombo, Sri Lanka",
     degree: "Primary and Secondary Education",
     period: "Jan 2008 – Mar 2022",
-    details: [
-      "G.C.E. Advanced Level: 3 A's, Physical Science Stream (Z-score: 2.1595)",
-      "G.C.E. Ordinary Level: 9 A's",
-    ],
   },
 ];
 
